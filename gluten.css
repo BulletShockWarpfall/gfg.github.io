@@ -1,0 +1,153 @@
+* {box-sizing: border-box;}
+body { background-color:#FFFFFF;
+	   color:#555555;
+	   font-family: Arial, Helvetica, sans-serif;
+	   }
+#wrapper { background-color: #90C7E3;
+		   background-image: linear-gradient(to bottom, #FFFFFF, #90C7E3);
+}  
+header { background-color: #156082; 
+         color: #FFFFFF; 
+		 letter-spacing: 0.25em;
+		 text-align: center;
+}
+header a {text-decoration: none;}
+header a:link {color: #FFFFFF;}
+header a:visited {color: #FFFFFF;}
+header a:hover {color: #90C7E3;}
+
+h1    { margin-bottom: 0; 
+        margin-top: 0;
+        font-family: Georgia, "Times New Roman", serif; 
+		padding-top: 0.5em;
+		padding-bottom: 0.5em;
+		font-size: 160%;
+}
+nav   { font-weight: bold;
+		padding: 0;
+		font-size: 80%;
+		text-align: center;
+		background-color: #a6caec;
+		border: 2px solid #000000;
+}
+nav ul{ list-style-type: none;
+		margin: 0;
+		padding-left: 0;
+		font-size: 1.2em;
+}
+nav li { border-bottom: 1px solid #002171;}
+nav a { text-decoration: none; }
+nav a:link{ color: #FFFFFF;}
+nav a:visited{ color: #FFFFFF;}
+nav a:hover{ color: #A52A2A;}
+main  { padding: 1px 20px 20px 20px;
+        display: block;
+		background-color: #FFF;
+		overflow: auto;
+}
+h2{color:#156082;font-family: Georgia, "Times New Roman", serif;
+	font-size: 130%}
+h3{color: #000033;font-family: Georgia, "Times New Roman", serif;
+font-size: 90%}
+h6{ color: #000033;font-family: Georgia, "Times New Roman", serif;
+	margin-top: 0.25em;
+	font-size: 60%
+}
+ul{list-style-image: url(marker.gif);}
+dt{color:#002171;}
+p{font-size: 85%;text-align: left;}
+footer { font-size: 60%;
+         font-style: italic;
+		 text-align: center;
+		 padding: 2em;
+		 font-family: Georgia, "Times New Roman", serif;
+		 background-color: #FFF;
+}
+caption{display: table-caption;
+caption-side: center;
+caption-side: bottom;
+font-size: 120%}
+
+table, th, td{
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 10px #000000;
+  font-size: 90%
+}
+th, td {
+  padding: 1em;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+#homehero { height: 250px;
+            background-image: url(glutenfree.jpg);
+			background-repeat: no-repeat;
+			background-size: 100% 100%; 
+}
+#recentrecipes { 
+            background-color: #D3D3D3;
+			background-repeat: no-repeat;
+			background-size: 100% 100%; 
+			padding-left: 1em;
+}
+#recentrecipes ul{ list-style-type: none;
+				   margin: 0;
+				   padding-left: 0;
+				   font-size: 80%;
+}
+form { display: flex;
+	   flex-flow: column nowrap;}
+@media (min-width: 600px) {
+	nav ul {display: flex;
+			flex-direction: row;
+			flex-wrap: nowrap;
+			justify-content: space-around;}
+	nav li {border-bottom: none;}
+	section {margin-left: 2em;
+			 margin-right: 2em;
+			 flex: 1;
+	}
+	.flow { display: flex;
+	flex-direction: row;}
+	form { max-width: 30em;
+	       width: 60%;
+		   display: grid;
+		   gap: 1em;
+		   grid-template-columns: 6em 1fr;}
+	input[type="submit"] { grid-column: 2 / 3;
+						   width: 9em;}
+}
+
+
+@media (min-width: 1024px) {
+	#wrapper {/*margin: auto;*/
+			  width: 100%;
+			  border: 1px solid #002171;
+			  box-shadow: 3px 3px 3px #002171;
+	}
+	nav {text-align: center;
+		 padding-bottom: 1em;}
+	@supports (display: grid) {
+		nav ul {flex-direction: ;
+				padding-top: 1em;}
+	.hero {grid-area: hero;}
+	.recent {grid-area: recent;}
+	header {grid-area: header;}
+	nav {grid-area: nav;}
+	main {grid-area: main;}
+	footer {grid-area: footer;}
+	#wrapper {display: grid;
+			  grid-template:
+			  "header header"
+			  "nav    nav"
+			  "recent hero"
+			  "recent    main"
+			  "footer    footer"
+			  /180px 1fr;
+		}
+	}
+}
+	
